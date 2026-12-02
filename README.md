@@ -1,16 +1,29 @@
-## Hi there 👋
+## About ME
 
 <!--
-**DylanBHolmes14/DylanBHolmes14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# About Me
 
-Here are some ideas to get you started:
+I am a Cybersecurity student at the University of Texas at San Antonio and a current H-E-B Partner.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am passionate about information security, technology, problem-solving, and continuous learning.
+
+## Areas of Interest
+- Cybersecurity
+- Penetration Testing
+- Security Engineering
+- Network Security
+- Security Operations
+- Python and Automation
+
+## Education
+University of Texas at San Antonio
+- Cybersecurity
+- Expected graduation: 2028
+
+## Current Goals
+- Develop practical cybersecurity skills
+- Build hands-on technical projects
+- Gain professional experience in information security
+- Expand my programming and networking knowledge
+
+
